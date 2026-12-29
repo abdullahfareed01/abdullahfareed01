@@ -1,16 +1,29 @@
-## Hi there 👋
+# Abdullah Fareed
 
-<!--
-**abdullahfareed01/abdullahfareed01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering student · Web development & applied AI**
 
-Here are some ideas to get you started:
+I build responsive web applications and experiment with AI agents, language models, and practical software solutions. I'm based in Karachi, Pakistan, and interested in junior engineering opportunities where I can contribute and keep learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio ↗](https://abdullahfareed.netlify.app/) · [Explore my repositories ↗](https://github.com/abdullahfareed01?tab=repositories)
+
+## Selected projects
+
+| Project | What I built or explored | Technologies |
+| :-- | :-- | :-- |
+| [Personal portfolio](https://github.com/abdullahfareed01/abdullah-fareed-portfolio) | Responsive portfolio with a profile-grounded AI assistant | Next.js, React, TypeScript, OpenRouter |
+| [Checkervia](https://github.com/abdullahfareed01/checkervia) | Checkers game with an AI opponent, validated move rules and automated tests | React, TypeScript, Vite, Vitest |
+| [Maze Agent](https://github.com/abdullahfareed01/maze-agent) | Tool-calling AI agent that explores a maze, tracks its path and reports results | Python, Jupyter, OpenRouter |
+
+## Technical focus
+
+- **Web development:** JavaScript, TypeScript, React, Next.js, HTML and CSS
+- **Applied AI:** Python, LLM integrations, tool calling and agent workflows
+- **Engineering practices:** Git, GitHub, testable code and project documentation
+
+## Currently developing
+
+I'm continuing to build hands-on projects, improve my understanding of software testing and deepen my skills in reliable, maintainable application development.
+
+---
+
+Thanks for visiting. Browse the projects above to see the code, documentation and setup instructions.
