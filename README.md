@@ -2,29 +2,26 @@
 
 **Software Engineering student · Web development & applied AI**
 
-I build responsive web applications and experiment with AI agents, language models, and practical software solutions. I'm based in Karachi, Pakistan, and interested in junior engineering opportunities where I can contribute and keep learning.
+Based in Karachi, Pakistan. I build responsive software, explore practical LLM integrations, and care about clear interfaces, reliable workflows, and maintainable code.
 
-[Portfolio ↗](https://abdullahfareed.netlify.app/) · [LinkedIn ↗](https://www.linkedin.com/in/abdullahfareedeng) · [Explore my repositories ↗](https://github.com/abdullahfareed01?tab=repositories)
+[Portfolio](https://abdullahfareed.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/abdullahfareedeng) · [Repositories](https://github.com/abdullahfareed01?tab=repositories)
 
-## Selected projects
+## Featured work
 
-| Project | What I built or explored | Technologies |
-| :-- | :-- | :-- |
-| [Personal portfolio](https://github.com/abdullahfareed01/abdullah-fareed-portfolio) | Responsive portfolio with a profile-grounded AI assistant | Next.js, React, TypeScript, OpenRouter |
-| [Checkervia](https://github.com/abdullahfareed01/checkervia) | Checkers game with an AI opponent, validated move rules and automated tests | React, TypeScript, Vite, Vitest |
-| [Neighbour Alerts](https://github.com/abdullahfareed01/neighbour-alerts) | Community-safety frontend prototype with incident maps and simulated reporting workflows | React, Leaflet, Tailwind CSS |
-| [Maze Agent](https://github.com/abdullahfareed01/maze-agent) | Tool-calling AI agent that explores a maze, tracks its path and reports results | Python, Jupyter, OpenRouter |
+| Project | Overview |
+| :-- | :-- |
+| **[Portfolio](https://github.com/abdullahfareed01/abdullah-fareed-portfolio)** · [Live](https://abdullahfareed.netlify.app/) | Responsive Next.js portfolio with a profile-grounded AI assistant. |
+| **[Checkervia](https://github.com/abdullahfareed01/checkervia)** · [Live](https://checkervia.netlify.app/) | TypeScript checkers game with a validated move engine, LLM opponent and automated rule tests. |
+| **[Neighbour Alerts](https://github.com/abdullahfareed01/neighbour-alerts)** · [Demo](https://neighbouralerts.netlify.app/dashboard) | React and Leaflet community-safety prototype using simulated incident and authentication data. |
+| **[Maze Agent](https://github.com/abdullahfareed01/maze-agent)** | Python tool-calling agent for maze exploration, visit tracking and run reporting. |
 
 ## Technical focus
 
-- **Web development:** JavaScript, TypeScript, React, Next.js, HTML and CSS
-- **Applied AI:** Python, LLM integrations, tool calling and agent workflows
-- **Engineering practices:** Git, GitHub, testable code and project documentation
+| Development | Applied AI | Engineering |
+| :-- | :-- | :-- |
+| JavaScript, TypeScript, React, Next.js, CSS | Python, OpenRouter, tool calling, LLM workflows | Git, GitHub, documentation, testing fundamentals |
 
-## Currently developing
+## Current direction
 
-I'm continuing to build hands-on projects, improve my understanding of software testing and deepen my skills in reliable, maintainable application development.
+Developing hands-on software projects and strengthening my knowledge of software quality, testing and application architecture. Open to junior engineering opportunities and collaboration.
 
----
-
-Thanks for visiting. Browse the projects above to see the code, documentation and setup instructions.
